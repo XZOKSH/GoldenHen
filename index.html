@@ -26,7 +26,9 @@
     .btn:active { transform:scale(.985); }
     .btn.primary { grid-column:1/-1; min-height:68px; color:#171107; background:linear-gradient(135deg,#f1d47b,#b88628); border-color:#ffe6a0; font-size:19px; }
     .btn.secondary { margin-top:15px; width:100%; background:#151515; border-color:#51482f; color:#d8c99d; }
-    .footer { margin-top:22px; color:#81785f; font-size:12px; line-height:1.7; }
+    .footer { margin-top:22px; color:#b9a36a; font-size:12px; line-height:1.9; letter-spacing:1px; }
+    .footer strong { color:var(--gold2); font-size:15px; letter-spacing:2px; text-shadow:0 0 14px #d8ad4540; }
+    .footer .credit { display:inline-block; margin:3px 0; padding:3px 11px; border:1px solid #5d4a22; border-radius:20px; color:#f0d27a; font-size:10px; letter-spacing:2px; }
     #crypto { display:none; margin-top:20px; padding:24px; background:#111; border:1px solid #5d4a22; border-radius:16px; overflow-wrap:anywhere; }
     #crypto h2 { color:var(--gold2); font-size:16px; }
     #crypto p { color:#d6c99f; font-size:13px; }
@@ -50,30 +52,11 @@
       <p class="hint">Choose the menu matching your console firmware.</p>
       <div class="grid">
         <a class="btn primary" href="g2all/index.html">GoldHEN Multi FW</a>
-        <a class="btn" href="505/index.html">5.05 FW v2.5</a>
-        <a class="btn" href="672goldhen/index.html">6.72 FW GoldHEN</a>
-        <a class="btn" href="672/index.html">6.72 FW v3.0</a>
-        <a class="btn" href="900goldhen/index.html">9.00 FW GoldHEN</a>
-        <a class="btn" href="900v3/index.html">9.00 FW v3.0</a>
-        <a class="btn secondary" href="restore/index.html">Restore Host</a>
       </div>
-      <button class="btn secondary" type="button" onclick="showDonations()">Donations</button>
     </section>
 
-    <section id="crypto">
-      <h2>DONATIONS</h2>
-      <p>Bitcoin (BTC)</p>
-      <p>bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm</p>
-      <p>Ethereum (ETH)</p>
-      <p>0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c</p>
-      <button class="btn secondary" type="button" onclick="hideDonations()">Return</button>
-    </section>
 
-    <footer class="footer">BARHOMA GOLDENHEN<br>Independent interface design · Thanks to the homebrew development community</footer>
+    <footer class="footer"><strong>ZIAD BARHOMA</strong><br><span class="credit">CODED BY ZIKA</span><br>BARHOMA GOLDENHEN · THE GOLDEN EDITION</footer>
   </main>
-  <script>
-    function showDonations(){document.getElementById('menu').style.display='none';document.getElementById('crypto').style.display='block';}
-    function hideDonations(){document.getElementById('crypto').style.display='none';document.getElementById('menu').style.display='block';}
-  </script>
 </body>
 </html>
